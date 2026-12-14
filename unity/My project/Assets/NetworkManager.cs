@@ -49,7 +49,7 @@ public class MetricsData
 public class NetworkManager : MonoBehaviour
 {
     [Header("WebSocket")]
-    public string serverUrl = "wss://neuralbft-backend-443293282760.asia-south1.run.app";
+    public string serverUrl = "wss://neuralbft-1097091139329.asia-south1.run.app";
 
     [Header("Prefabs")]
     [Tooltip("No longer used: messages are drawn by MessageTraffic. Kept so existing scenes keep their reference.")]

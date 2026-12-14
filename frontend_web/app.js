@@ -37,7 +37,7 @@ const isLocal = window.location.hostname === 'localhost' || window.location.host
 // ?ws= (pointing the page at another server) is honoured only locally, so a crafted link can
 // never make the live site send your session to someone else's server
 const base_ws = (isLocal && new URLSearchParams(location.search).get('ws')) ||
-               (isLocal ? 'ws://127.0.0.1:8765' : 'wss://neuralbft-backend-443293282760.asia-south1.run.app');
+               (isLocal ? 'ws://127.0.0.1:8765' : 'wss://neuralbft-1097091139329.asia-south1.run.app');
 // No credentials in the URL (URLs end up in server logs): the token is sent as the first message
 const WS_URL = base_ws;
 

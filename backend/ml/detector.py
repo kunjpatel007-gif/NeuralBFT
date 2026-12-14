@@ -26,7 +26,7 @@ FEATURE_NAMES = [
 class ByzantineDetector:
     def __init__(self):
         self.csv_path = os.path.join(os.path.dirname(__file__), 'master_training_data_ORGANIC.csv')
-        self.bucket_name = "neuralbft-ml-data-2026"
+        self.bucket_name = os.environ.get("GCS_BUCKET_NAME", "neuralbft-ml-data")
         
         # ── Models ──
         self.nn = RandomForestClassifier(

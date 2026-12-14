@@ -13,7 +13,7 @@ public class TelemetryClient : MonoBehaviour
 {
     [Header("Connection")]
     public string localUrl = "ws://127.0.0.1:8765"; // backend serves telemetry on the main port
-    public string prodUrl = "wss://neuralbft-backend-443293282760.asia-south1.run.app";
+    public string prodUrl = "wss://neuralbft-1097091139329.asia-south1.run.app";
     
     [HideInInspector]
     public string serverUrl;
